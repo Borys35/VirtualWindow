@@ -1,0 +1,3 @@
+res://main_scene.tscn
+res://scripts/world_manager.gd
+res://scripts/camera_holder.gd
